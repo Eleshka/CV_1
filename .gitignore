@@ -36,6 +36,11 @@ MANIFEST
 pip-log.txt
 pip-delete-this-directory.txt
 
+*.pt
+*.pth
+*.h5
+models/
+
 # Unit test / coverage reports
 htmlcov/
 .tox/
